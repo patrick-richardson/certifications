@@ -1,4 +1,4 @@
-# Certifications
+# Certificates
 
 This directory contains my completed LinkedIn Learning certifications,
 organized by domain to support my development toward a Systems Engineer / DevOps role.
